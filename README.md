@@ -10,7 +10,7 @@ minimum symmetry.
 
 Why it wins: one clear comic idea with a big readable silhouette (robot +
 oversized loaf), an expressive upturned face that sells earnest pride, flour
-splats and steam for storytelling, and a warm, uncluttered kitchen that keeps
+splats, steam, a flour sack and a plate of practice rolls for storytelling, and a warm, uncluttered kitchen that keeps
 the focus on the baker and its bread. Drawn programmatically at 2048x2048 and
 downscaled to a crisp 1024x1024 PNG.
 
