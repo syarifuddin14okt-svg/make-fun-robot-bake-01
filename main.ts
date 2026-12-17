@@ -1,3 +1,4 @@
+// Copies the shipped 1024x1024 artwork to the output mount and verifies it.
 import { copyFileSync, mkdirSync, readFileSync, statSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
